@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dynamic Website</title>
+        <style>
+            body {
+                front-family: Arial;
+                background-color: green;
+                text-align: side;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id="message">Hello User!</h1>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("message").innerHTML = "You clicked the button!"
+        }
+    </script>
+    </body>
+</html>
